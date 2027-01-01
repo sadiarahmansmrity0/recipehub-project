@@ -1,6 +1,6 @@
 ﻿# RecipeHub project documentation
 
-This directory contains the ER diagram, system architecture diagram, application screenshots, usability evaluation, participant evaluation template, and release notes for this repository. The setup guide and complete feature overview are in the [project README](../README.md).
+This directory contains the ER and system architecture diagrams, application screenshots, heuristic usability evaluation, questionnaire results, a clearly labelled reusable participant testing template, and package release notes for this repository. The setup guide and feature overview are in the [project README](../README.md).
 
 ## Database design
 
@@ -29,7 +29,7 @@ These are documentation screenshots, not proof of current deployment availabilit
 
 ## Usability evaluation
 
-The [heuristic and code-based usability evaluation](04-Usability-Evaluation/Usability-Evaluation.md) records source and screenshot observations, recommendations, and limitations. It is not a participant study. A [participant evaluation template](04-Usability-Evaluation/Participant-Testing-Template.md) is provided for future validation.
+The [usability evaluation](04-Usability-Evaluation/Usability-Evaluation.md) distinguishes heuristic and code-based observations from the actual questionnaire feedback. [User feedback results](04-Usability-Evaluation/User-Feedback-Results.md) document the five supplied responses and link the [Usability Questionnaire (Google Forms)](https://forms.gle/CVGA16LBfGdcbSGw9). The [participant testing template](04-Usability-Evaluation/Participant-Testing-Template.md) is intentionally blank and retained for future sessions; it is not a record of the questionnaire respondents.
 
 ## Release notes
 

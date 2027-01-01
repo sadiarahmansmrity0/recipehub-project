@@ -16,11 +16,11 @@ This release note describes the Next.js and React frontend package declared as v
 
 ## Automated checks
 
-- Frontend Jest/React Testing Library suite: **5 passed, 0 failed, 0 skipped** in the final synchronization run.
-- Production `next build`: passed.
+- Frontend Jest/React Testing Library suite: **5 passed, 0 failed, 0 skipped** in the documentation audit verification run.
+- Production `next build`: passed in the documentation audit verification run.
 - Focused lint on the recipe details page and its test: 0 errors, 2 warnings. Full client lint reports 17 errors and 37 warnings elsewhere in the project.
 - Tests render the actual recipe details page and exercise public review display, signed-out sign-in navigation, star selection, submission feedback, pending state, and server validation feedback using mocked API responses.
-- No real Stripe payment, live authentication, browser matrix, or participant usability study was performed.
+- No real Stripe payment, live authentication, or browser matrix was tested. Questionnaire feedback from five respondents is documented in the [user feedback results](../04-Usability-Evaluation/User-Feedback-Results.md); it does not provide observed task success rates.
 
 ## Documentation and deployment
 
@@ -30,4 +30,4 @@ The combined repository includes ER and architecture diagrams, application scree
 
 - Full-project lint reports existing errors and warnings; this was not resolved as part of documentation and test synchronization.
 - Responsive behavior and accessibility have not been validated across real devices or assistive technologies.
-- The usability report is a source/screenshot-based heuristic review, not a participant study.
+- The heuristic review is source/screenshot-based and is distinct from the five-respondent questionnaire results.

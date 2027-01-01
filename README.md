@@ -59,7 +59,7 @@ Screenshots are existing documentation captures; they do not establish that the 
 - [Purchased recipe](documentation/03-Application-Screenshots/08-Purchased-recipe.png)
 - [Admin transactions](documentation/03-Application-Screenshots/09-Admin-transaction-page.png)
 
-See the [documentation index](documentation/README.md), the [heuristic usability evaluation](documentation/04-Usability-Evaluation/Usability-Evaluation.md), the [participant evaluation template](documentation/04-Usability-Evaluation/Participant-Testing-Template.md), and [release notes](documentation/05-Release-Notes/README.md).
+See the [documentation index](documentation/README.md), the [usability evaluation](documentation/04-Usability-Evaluation/Usability-Evaluation.md), the [five-respondent user feedback results](documentation/04-Usability-Evaluation/User-Feedback-Results.md), the [participant testing template for future sessions](documentation/04-Usability-Evaluation/Participant-Testing-Template.md), and [release notes](documentation/05-Release-Notes/README.md). The questionnaire is available as the [Usability Questionnaire (Google Forms)](https://forms.gle/CVGA16LBfGdcbSGw9).
 
 ## Repository structure
 
@@ -149,7 +149,7 @@ npm test
 
 The frontend suite uses Jest, jsdom, and React Testing Library to exercise the recipe detail and Ratings & Reviews user interactions with mocked API responses.
 
-Latest verification for this repository: **20 backend tests passed; 5 frontend tests passed**. The production frontend build passed. Focused lint on the recipe detail page and its test reported 0 errors and 2 warnings. Full client lint reports 17 errors and 37 warnings across the wider existing project; those unrelated findings were not changed as part of this work. See the [release notes](documentation/05-Release-Notes/README.md) for test scope and limitations.
+Verification performed during this documentation audit: **20 backend tests passed; 5 frontend tests passed**. These are separate suite results and are not combined. The production frontend build also passed during this audit. Focused lint has a prior recorded pass; full client lint has a prior recorded result of 17 errors and 37 warnings across the wider project. See the [release notes](documentation/05-Release-Notes/README.md) for test scope and limitations.
 
 Other available commands are `npm run build` and `npm run lint` in `recipehub-client`.
 
@@ -163,9 +163,9 @@ The source documentation/configuration lists these service URLs. Their present a
 
 Package versions currently declare client `0.1.0` and server `1.0.0`. Release notes are prepared for these component versions. No release publication is claimed.
 
-## Future improvements
+## Further work
 
-- Conduct participant usability sessions and document actual observations.
+- Conduct additional usability sessions with more participants and document observed task behavior.
 - Validate accessibility and responsive behavior with keyboard, assistive technology, and mobile/tablet testing.
 - Resolve existing full-project lint findings and extend test coverage for external-service success flows using safe mocks.
 - Confirm deployment availability and deployed revisions during release publication.

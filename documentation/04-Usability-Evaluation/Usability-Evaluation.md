@@ -6,9 +6,9 @@ Review the clarity and usability of the main RecipeHub journeys and identify pra
 
 ## Method and integrity statement
 
-This is a **heuristic and code-based review** of the inspected Next.js client, Express routes, and existing desktop screenshots in `03-Application-Screenshots`. It uses task completion, ease of learning, navigation clarity, consistency, feedback, readability, validation, responsive behavior, visibility of important actions, and basic accessibility as review criteria.
+This is a **heuristic and code-based review** of the inspected Next.js client, Express routes, and existing desktop screenshots in `03-Application-Screenshots`. It uses task completion, ease of learning, navigation clarity, consistency, feedback, readability, validation, responsive behavior, visibility of important actions, and basic accessibility as review criteria. No live browser walkthrough or deployment check was performed for the heuristic review.
 
-No live browser walkthrough or deployment check was performed for this report. No participants were recruited, no survey was administered, and no satisfaction scores or task success rates were collected. The observations below are limited to source and screenshot evidence; recommendations that need interaction or viewport testing are identified as such.
+Actual questionnaire feedback from five respondents is documented separately in [User Feedback Results](User-Feedback-Results.md). It is participant evidence and is not combined with heuristic judgments. The questionnaire is available at **[Usability Questionnaire (Google Forms)](https://forms.gle/CVGA16LBfGdcbSGw9)**. No response spreadsheet or dashboard link is claimed.
 
 ## Scope
 
@@ -42,7 +42,7 @@ Priorities reflect likely user impact and the limited evidence in this heuristic
 
 ## Recommendations
 
-1. Run the participant protocol with representative visitors, members, premium users, and administrators where available; record task completion and observed friction without collecting unnecessary personal data.
+1. Follow up on the lower individual cooking-instruction and favourites ratings reported in the questionnaire; ask participants about causes and observe the relevant tasks.
 2. Test navigation and forms at narrow widths and with keyboard-only interaction; verify labels, focus order, visible focus, and announcement of validation/status messages.
 3. Explain recipe submission limits and recipe-content requirements before users complete the form.
 4. Validate homepage statistics against a data source or mark them as illustrative.
@@ -52,7 +52,8 @@ Priorities reflect likely user impact and the limited evidence in this heuristic
 ## Limitations
 
 - This was a source-and-screenshot heuristic review, not a live usability session.
-- No participants, interviews, survey responses, completion times, or satisfaction scores are represented.
+- Questionnaire feedback from five respondents is available in the companion results report. No interviews, completion times, or observed task success rates were supplied.
+- The questionnaire sample is small; its percentages and individual lower ratings are preliminary descriptive signals, not statistically representative findings.
 - Existing screenshots show desktop states and may not match the current live deployment.
 - External dependencies, including Google sign-in, ImgBB, MongoDB hosting, and Stripe, were not exercised as part of this review.
 - Recommendations about actual task difficulty and responsive behavior require direct user and device testing.
@@ -63,7 +64,8 @@ The inspected interface has recognizable navigation, role-specific dashboard are
 
 ## Related material
 
-- [Participant testing template](Participant-Testing-Template.md)
+- [User feedback results](User-Feedback-Results.md)
+- [Participant testing template for future sessions](Participant-Testing-Template.md)
 - [Application screenshots](../03-Application-Screenshots/)
 - [System architecture](../02-System-Architecture/RecipeHub_Architecture.png)
 - [MongoDB ER diagram](../01-ER-Diagram/RecipeHub_MongoDB_ERD.png)
